@@ -18,4 +18,4 @@ https://react-digital-clock-orpin.vercel.app/
 - Displays current date
 
 ## 👩‍💻 Author
-Sania Afreen
+Sania.
