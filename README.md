@@ -3,7 +3,7 @@
 A simple and responsive Digital Clock built using React JS.
 
 ## 🚀 Live Demo
-react-digital-clock-orpin.vercel.app
+https://react-digital-clock-orpin.vercel.app/
 
 ## 🛠️ Technologies Used
 - React JS
